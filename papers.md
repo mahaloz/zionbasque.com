@@ -13,20 +13,20 @@ _NDSS (forthcoming)_<br>
 <span class="w3-text-grey">Code</span> | <span class="w3-text-grey">Slides</span>
 
 ### 2026
-**[Fine Tuning LLM-Based Decompiler Backend for Output Code Quality and Trustworthiness](/files/papers/dlift.pdf?v=4)**<br>
-_IEEE TPS_<br>
+**[Decompiling the Synergy: An Empirical Study of Human–LLM Teaming in Software Reverse Engineering](/files/papers/dec-synergy-study.pdf)**<br>
+_NDSS_ &nbsp; <span class="award-tag">★ Distinguished Paper Award</span><br>
 <span class="w3-text-grey">Code</span> | <span class="w3-text-grey">Slides</span>
 
 **[Oxidizer: Toward Concise and High-fidelity Rust Decompilation](/files/papers/oxidizer_sp26.pdf)**<br>
 _IEEE S&P_<br>
 <span class="w3-text-grey">Code</span> | <span class="w3-text-grey">Slides</span>
 
-**[BuildBench: Benchmarking LLM Agents on Compiling Real-World Open-Source Software](/files/papers/buildbench.pdf?v=2)**<br>
-_TMLR_<br>
+**[Fine Tuning LLM-Based Decompiler Backend for Output Code Quality and Trustworthiness](/files/papers/dlift.pdf?v=4)**<br>
+_IEEE TPS_<br>
 <span class="w3-text-grey">Code</span> | <span class="w3-text-grey">Slides</span>
 
-**[Decompiling the Synergy: An Empirical Study of Human–LLM Teaming in Software Reverse Engineering](/files/papers/dec-synergy-study.pdf)**<br>
-_NDSS_ &nbsp; <span class="award-tag">★ Distinguished Paper Award</span><br>
+**[BuildBench: Benchmarking LLM Agents on Compiling Real-World Open-Source Software](/files/papers/buildbench.pdf?v=2)**<br>
+_TMLR_<br>
 <span class="w3-text-grey">Code</span> | <span class="w3-text-grey">Slides</span>
 
 ### 2024

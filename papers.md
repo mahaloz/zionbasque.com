@@ -7,6 +7,11 @@ layout: default
 <hr style="width:200px" class="w3-opacity">
 [Google Scholar](https://scholar.google.com/citations?user=RKZkfRQAAAAJ&hl=en)
 
+### 2027
+**[Pushan: Trace-Free Deobfuscation of Virtualization-Obfuscated Binaries](/files/papers/pushan-ndss27.pdf)**<br>
+_NDSS (forthcoming)_<br>
+<span class="w3-text-grey">Code</span> | <span class="w3-text-grey">Slides</span>
+
 ### 2026
 **[Oxidizer: Toward Concise and High-fidelity Rust Decompilation](/files/papers/oxidizer_sp26.pdf)**<br>
 _IEEE S&P_<br>
